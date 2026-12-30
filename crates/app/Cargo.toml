@@ -1,0 +1,38 @@
+[package]
+name = "revesso"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+agents = { path = "../agents" }
+alacritty_terminal = { version = "0.26.0", default-features = false }
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+gpui-kit = { version = "1.2.0", features = [
+    "tree-sitter-rust",
+    "tree-sitter-typescript",
+    "tree-sitter-tsx",
+    "tree-sitter-javascript",
+    "tree-sitter-python",
+    "tree-sitter-toml",
+] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+files = { path = "../files" }
+language = { path = "../language" }
+lsp-types = "0.97"
+programs = { path = "../programs" }
+releases = { path = "../releases" }
+review = { path = "../review" }
+skills = { path = "../skills" }
+
+[build-dependencies]
+embed-resource = "3"
+
+[features]
+# UI verification only: lets a local script drive the window. Never ship it.
+driver = ["gpui-kit/driver-in-release"]
+
+[dev-dependencies]
+tempfile = "3"
