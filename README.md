@@ -206,6 +206,10 @@ Antes de cada turno o Revesso copia os arquivos da pasta para um arquivo tempor�
 
 `IDE_METRICS=1` escreve tempos de abertura e de edição no stderr.
 
+## Licença
+
+O código do Revesso é livre, com a [licença MIT](LICENSE): use, mude e distribua, mantendo o aviso de autoria.
+
 ## Créditos
 
 Fonte Inter, licença OFL em `crates/app/assets/Inter-LICENSE.txt`. Ícones Lucide, licença ISC. As licenças das bibliotecas vão com o instalador, em `LICENCAS.txt`. O código usa Cascadia Mono quando instalada, senão Consolas.

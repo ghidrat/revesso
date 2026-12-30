@@ -96,7 +96,9 @@ def main():
                 order.append(text)
             known[text].append(about)
     fonts = (ROOT / "crates/app/assets/Inter-LICENSE.txt").read_text(encoding="utf-8")
+    own = (ROOT / "LICENSE").read_text(encoding="utf-8")
     parts = [
+        "Revesso\n\n" + own.strip(),
         "O Revesso usa o trabalho de outras pessoas. Estas são as licenças delas.",
         "Fonte Inter\n\n" + fonts.strip(),
         *("\n".join(known[text]) + "\n\n" + text for text in order),
